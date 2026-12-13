@@ -17,4 +17,4 @@ Apri l'app → scheda **Info** → **Verifica installazione**: ogni voce deve av
 - ✗ su Icona o Manifest → i file non sono nella radice del repository: ricaricali.
 - ✗ su https → stai aprendo il file dello zip e non l'indirizzo github.io.
 
-Dopo ogni modifica a `data.js` cambia `maya-v5` in `maya-v6` in `sw.js`.
+Dopo ogni modifica a `data.js` cambia `maya-v6` in `maya-v7` in `sw.js`.
