@@ -1,26 +1,20 @@
-# Nel paese dei Maya · Im Land der Maya · In the land of the Maya — 2026–27
+# Nel paese dei Maya · app di viaggio (IT / DE / EN)
 
-App di viaggio (PWA) · Reise-App · Travel app — IT / DE / EN
+Tutti i file stanno in UNA sola cartella, senza sottocartelle: si caricano anche dal telefono.
 
-## 1. Pubblicare su GitHub Pages
-1. github.com → **New repository** → `maya-2027` → **Public** → Create.
-2. **Add file → Upload files**: carica TUTTO il contenuto di questa cartella (anche `icons`, `fonts`, `vendor`, `.nojekyll`) → Commit.
-   *(Se `.nojekyll` non si vede, non è un problema.)*
-3. **Settings → Pages** → Source: *Deploy from a branch* → Branch `main`, cartella `/ (root)` → Save.
-4. Dopo 1–2 minuti compare l'indirizzo `https://TUO-UTENTE.github.io/maya-2027/` — aprilo dal telefono.
+## Pubblicare (GitHub Pages)
+1. Nel repository `maya-2027` cancella i file vecchi (o crea un repository nuovo, **Public**).
+2. **Add file → Upload files** → seleziona TUTTI i file dello zip (sono 21) → **Commit changes**.
+3. **Settings → Pages** → *Deploy from a branch* → `main` / `/ (root)` → Save.
+4. Aspetta «Your site is live» e apri sul telefono `https://TUO-UTENTE.github.io/maya-2027/`.
 
-## 2. Installare sul telefono
-- **iPhone:** apri l'indirizzo in **Safari** (non Chrome) → Condividi □↑ → *Aggiungi a Home*.
-- **Android:** apri in **Chrome** → compare il banner «Installa» nella schermata Oggi, oppure menu ⋮ → *Installa app*.
+## Installare
+- **Android – Chrome:** menu ⋮ → **Installa app** (oppure «Aggiungi a schermata Home» → Installa).
+- **iPhone – Safari:** Condividi □↑ → **Aggiungi a Home**.
 
-## Se non si lascia installare
-- Apri l'indirizzo **https://…github.io/…** — non il file index.html dello zip e non un'anteprima.
-- Aspetta che GitHub Pages abbia finito (Settings → Pages mostra «Your site is live»), poi ricarica la pagina due volte.
-- Verifica che nel repository ci siano `index.html`, `manifest.json`, `sw.js` e le cartelle `icons`, `fonts`, `vendor` direttamente nella radice (non dentro un'altra cartella).
-- Nel repository il nome della cartella/indirizzo cambia il percorso: l'app usa percorsi relativi, quindi funziona in qualsiasi sottocartella.
+## Se non si installa
+Apri l'app → scheda **Info** → **Verifica installazione**: ogni voce deve avere ✓ (tranne l'ultima, che diventa ✓ dopo l'installazione).
+- ✗ su Icona o Manifest → i file non sono nella radice del repository: ricaricali.
+- ✗ su https → stai aprendo il file dello zip e non l'indirizzo github.io.
 
-## Mappa
-Mappa vera OpenStreetMap con percorso e tappe numerate. Le zone che guardi con la rete restano salvate per l'offline; senza rete restano confini e percorso. Il tasto ◎ mostra la tua posizione (GPS).
-
-## Aggiornare
-I contenuti sono in `data.js`. Dopo ogni modifica cambia `maya-v4` in `maya-v5` in `sw.js`.
+Dopo ogni modifica a `data.js` cambia `maya-v5` in `maya-v6` in `sw.js`.
